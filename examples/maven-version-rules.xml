@@ -8,7 +8,7 @@
         <!-- Pin kotlin to pre-V2.5.x -->
         <rule groupId="org.jetbrains.kotlin" artifactId="kotlin-maven-plugin" comparisonMethod="maven">
             <ignoreVersions>
-                <ignoreVersion type="regex">^2\.(?:[4-9]|[1-9]\d+)\..*$</ignoreVersion> <!-- Ignore v2.5.x + -->
+                <ignoreVersion type="regex">^2\.(?:[5-9]|[1-9]\d+)\..*$</ignoreVersion> <!-- Ignore v2.5.x + -->
                 <ignoreVersion type="regex">^(?:[3-9]|[1-9]\d+)$</ignoreVersion> <!-- Ignore v3.x + -->
             </ignoreVersions>
         </rule>
